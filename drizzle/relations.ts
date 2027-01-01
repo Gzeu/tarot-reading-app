@@ -1,2 +1,5 @@
 import { relations } from "drizzle-orm";
-import {} from "./schema";
+import * as schema from "./schema";
+
+export const userRelations = relations(schema.users, ({ one, many }) => ({
+}));
